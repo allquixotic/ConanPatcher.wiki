@@ -17,7 +17,7 @@
  - Whenever the Greyfalls admins notify the community that the server side mods have been updated, *or* when you are unable to join the server due to an error message, run the patcher again. You do not need to re-download the patcher unless instructed by an admin or allquixotic (the author of this patcher software).
  - If re-running the patcher doesn't fix your problem, the mods may need to be synced up on the server. Please ping allquixotic#2369 on Discord to update the mods on the patcher server.
 
-## The patcher might need you to do two things:
+## The patcher might need your permission:
 
  1. When you first run the patcher (conanpatcher.exe), Windows SmartScreen might display a pop-up saying that it doesn't recognize the executable. If you get this, click "More Info", then "Run Anyway". This is because the EXE I'm sending is new and Windows doesn't yet trust it.
  2. If Windows or your firewall software prompts you to allow "rsync.exe" through the firewall, please allow it. Rsync needs to get through your firewall to communicate with my server and download the patch data.
