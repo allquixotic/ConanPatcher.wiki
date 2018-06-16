@@ -7,7 +7,7 @@
  
 ## Get the patcher
  
-  - Download this file: https://smcnam.me/greyfalls-conanpatcher-0.9.2.zip
+  - Download this file: https://smcnam.me/greyfalls-conanpatcher-0.9.3.zip
   - **Unzip** all the files to a folder somewhere (e.g. Downloads or Desktop) and run conanpatcher.exe (**Note:** Do not simply run conanpatcher.exe from *inside* the .zip file - this won't work.)
   - Click the "Patch!" button and wait for the black command line window to finish doing its work.
   - If you have any problems, click "Copy Log to Clipboard" and send them to allquixotic#2369 on Discord.
